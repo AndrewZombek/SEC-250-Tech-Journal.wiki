@@ -77,8 +77,8 @@ Neighbor1 could only view the file.
 Neighbor2 was able to edit the file.
 
 # Key Concepts Demonstrated
-Defense in Depth
-Network Access Control (Firewall)
-NTFS Permissions
-Remote Desktop Access
-Role-based Access Control
+- Defense in Depth
+- Network Access Control (Firewall)
+- NTFS Permissions
+- Remote Desktop Access
+- Role-based Access Control
